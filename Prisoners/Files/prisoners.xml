@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Prison>
+  <Name>Тюрьма №1</Name>
+  <Address>ул. Тюремная 1</Address>
+  <Prisoners>
+    <Prisoner>
+      <Id>1</Id>
+      <FullName>Иванов Иван Иванович</FullName>
+      <Crime>Кража</Crime>
+      <CellNumber>5</CellNumber>
+    </Prisoner>
+    <Prisoner>
+      <Id>2</Id>
+      <FullName>Петров Петр Петрович</FullName>
+      <Crime>Грабеж</Crime>
+      <CellNumber>7</CellNumber>
+    </Prisoner>
+  </Prisoners>
+</Prison>
